@@ -2,8 +2,8 @@
 编辑网络链接ipv4为与Baxter机器人同一网段，Baxter机器人为10.1.1.12，并启动baxter.sh sim仿真，设置环境。
 
 
-`   $ cd ~/ros_ws/
-   $ ./baxter.sh`
+`$ cd ~/ros_ws/`
+`$ ./baxter.sh`
 
 第二步，启动启动终端，打开Baxter Gazebo，需要导入models，否则模型会很黑
 $ roslaunch baxter_gazebo baxter_world.launch
